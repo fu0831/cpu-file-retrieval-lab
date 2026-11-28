@@ -1,0 +1,13 @@
+split,index,config,search,queries,recall10,files,pool_hit,hit5
+dev,exact,-,-,10,1.0,23.1,1.0,0.4
+test,exact,-,-,40,1.0,24.5,0.75,0.425
+dev,graph,M=16;efConstruction=100,efSearch=64,10,0.99,22.7,0.9,0.4
+test,graph,M=16;efConstruction=100,efSearch=64,40,0.995,24.2,0.775,0.425
+dev,graph,M=16;efConstruction=100,efSearch=256,10,1.0,23.0,1.0,0.4
+test,graph,M=16;efConstruction=100,efSearch=256,40,1.0,24.5,0.775,0.425
+dev,cluster,nlist=64;m=16;nbits=4,nprobe=8,10,0.33,23.7,1.0,0.5
+test,cluster,nlist=64;m=16;nbits=4,nprobe=8,40,0.253,25.7,0.625,0.375
+dev,cluster,nlist=64;m=48;nbits=8,nprobe=4,10,0.7,24.1,1.0,0.5
+test,cluster,nlist=64;m=48;nbits=8,nprobe=4,40,0.58,24.2,0.75,0.45
+dev,cluster,nlist=64;m=48;nbits=8,nprobe=8,10,0.72,24.0,1.0,0.5
+test,cluster,nlist=64;m=48;nbits=8,nprobe=8,40,0.638,24.3,0.725,0.4

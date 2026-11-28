@@ -1,0 +1,13 @@
+metric,value
+chunks,8045
+files,186
+dims,384
+gap10_11_mean,0.0033
+gap10_11_median,0.0017
+gap10_11_min,0.0
+gap10_11_max,0.0199
+pair_distance,1.414
+pq_error_m16b4,0.405
+code_bytes_m16b4,64360
+pq_error_m48b8,0.141
+code_bytes_m48b8,386160
